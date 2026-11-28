@@ -6,6 +6,6 @@ Utilize os menus ao lado para configurar o sistema.
 > Recomenda-se que a configuração seja na ordem apresentada no menu lateral.
 
 > [!NOTE]
-> Wiki sendo criado...
+> Wiki em processo de desenvolvimento...
 
 
