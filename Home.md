@@ -1,6 +1,7 @@
-Bem-vindo ao Wiki do HF Manager
+# Bem-vindo ao Wiki do HF Manager
 
-- Utilize os menus ao lado para configurar o sistema.
-- Configure na ordem apresentada no menu lateral
+Utilize os menus ao lado para configurar o sistema.
 
+> [!IMPORTANT]
+> Configure na ordem apresentada no menu lateral.
 
