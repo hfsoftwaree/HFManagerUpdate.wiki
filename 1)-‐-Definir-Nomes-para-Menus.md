@@ -4,7 +4,7 @@ Para configurar o nome dos menus de acordo com o nome do servidor ou algum ident
 - Clique em Configuração;
 - Selecione Menu;
 - Clique em: Alterar Nome [s1];
-  - Informe o nome do primeiro servidor;
+  - Informe o nome do primeiro servidor;<br>
     Ex: Chernarus (Aqui foi utilizado o nome do mapa)
 
 Nota:<br>
