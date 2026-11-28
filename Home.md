@@ -3,5 +3,5 @@
 Utilize os menus ao lado para configurar o sistema.
 
 > [!IMPORTANT]
-> Configure na ordem apresentada no menu lateral.
+> Recomenda-se que a configuração seja na ordem apresentada no menu lateral.
 
