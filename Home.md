@@ -1,1 +1,6 @@
-Welcome to the HFManagerUpdate wiki!
+Bem-vindo ao Wiki do HF Manager
+
+- Utilize os menus ao lado para configurar o sistema.
+- Configure na órdem apresentada no menu lateral
+
+
