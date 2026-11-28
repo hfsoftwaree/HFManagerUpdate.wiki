@@ -5,3 +5,7 @@ Utilize os menus ao lado para configurar o sistema.
 > [!IMPORTANT]
 > Recomenda-se que a configuração seja na ordem apresentada no menu lateral.
 
+> [!NOTE]
+> Wiki sendo criado...
+
+
