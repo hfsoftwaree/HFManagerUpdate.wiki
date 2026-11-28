@@ -12,4 +12,4 @@ Para configurar o nome dos menus de acordo com o nome do servidor (ou outro iden
 > [!NOTE]
 > Caso haja mais de um servidor, repita o mesmo procedimento para os demais.
 
-<img width="463" height="361" alt="menus" src="https://github.com/user-attachments/assets/5eac94af-22d5-4f70-8d09-f5fb5fe476c8" />
+<br><img width="417" height="362" alt="menus" src="https://github.com/user-attachments/assets/613bf384-2b3b-4218-9b19-178b4cd1629b" />
