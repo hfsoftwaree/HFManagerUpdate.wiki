@@ -23,3 +23,6 @@ Para configurar o diretório para o formulário Update MOD, siga as etapas abaix
 
 > [!IMPORTANT]
 > Ao verificar atualizações de MOD de forma manual clicando em "VERIFICAR AGORA", aguarde o sistema terminar o processo.
+<br>
+
+<img width="716" height="330" alt="1" src="https://github.com/user-attachments/assets/68c6abfa-6152-4fc5-bc9d-3b1b98ca2be8" />
