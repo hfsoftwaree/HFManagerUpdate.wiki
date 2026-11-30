@@ -35,7 +35,7 @@ Exemplo de envio para o discord:
 <img width="564" height="131" alt="Capture" src="https://github.com/user-attachments/assets/e4ad2eb1-50d0-4264-a33d-02a74204c0a0" />
 
 > [!NOTE]
-> - Ao utilizar o texto padrão da imagem, certifique-se de informar o mesmo tempo configurado no seu arquivo type.xml.
+> - Ao utilizar o texto padrão da imagem, certifique-se de informar o mesmo tempo configurado no seu arquivo de configuração do KOTH.
 > - Texto padrão da imagem: **Evento iniciado! Duração de 120 minutos**.
 
 
