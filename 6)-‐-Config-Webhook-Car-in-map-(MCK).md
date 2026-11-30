@@ -31,3 +31,7 @@ Para configurar o canal do Discord que receberá informações sobre veículos n
 | **SALVAR** | Salva os dados inseridos no formulário. |
 | **RETORNAR** | Fecha o formulário atual. |
 <br>
+<img width="882" height="538" alt="Untitled" src="https://github.com/user-attachments/assets/95f6093c-11d0-4950-9b02-477e285db2e4" />
+<br><br>Lista vanilla:
+<br><img width="508" height="580" alt="1" src="https://github.com/user-attachments/assets/64080ea5-8fcb-4db5-802a-ebd4750d0d98" />
+
