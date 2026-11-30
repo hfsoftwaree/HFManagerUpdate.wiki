@@ -1,5 +1,10 @@
 # Configurar Webhook Car Deleted/Virtualized (MCK)
 
+> [!IMPORTANT]
+> - Para utilizar as funções deste formulário, se faz necessário o mod: https://steamcommunity.com/sharedfiles/filedetails/?id=2049002856
+> - Se seu servidor não utiliza este mod, não informe nada aqui.
+<br>
+
 Para configurar o canal do Discord que receberá informações sobre veículos removidos do mapa, siga as etapas abaixo:
 
 1. Clique em **Configuração**.
