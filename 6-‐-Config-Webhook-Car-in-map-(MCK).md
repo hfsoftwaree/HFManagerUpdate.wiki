@@ -1,5 +1,9 @@
 # Configurar Webhook Car in Map (MCK)
 
+> [!IMPORTANT]
+> - Para utilizar as funções deste formulário, se faz necessário o mod: https://steamcommunity.com/sharedfiles/filedetails/?id=2049002856
+> - Se seu servidor não utiliza este mod, não informe nada aqui.
+<br>
 Para configurar o canal do Discord que receberá informações sobre veículos no mapa e suas respectivas posições quando o servidor iniciar, siga as etapas abaixo:
 
 1. Clique em **Configuração**.
@@ -13,12 +17,12 @@ Para configurar o canal do Discord que receberá informações sobre veículos n
    | 2 | s2 | Informe o endereço do canal do Discord que receberá a mensagem com as informações sobre veículos no mapa para o servidor 2. |
    | 3 | s3 | Informe o endereço do canal do Discord que receberá a mensagem com as informações sobre veículos no mapa para o servidor 3. |
 
-> [!NOTE]
-> Ao marcar a opção "Não mostrar veículos da lista" não será enviado ao discord, quando o servidor iniciar, a posição dos veículos listados. Isso é útil quando o servidor possui eventos de spaw de veículos e os mesmos não devem ser informado sua posição aos players.
-> Para editar a lista, basta clicar no link "Lista" e alterar ou acrescentar os dados do arquivo.
-> Ao adicionar novos veículos, informe o nome de classe do veículo desejado. Recomenda-se copiar e colar o nome de classe, pois se ficar errado o sistema irá enviar a posição do veículo normalmente.
-
 5. Clique em **Salvar** para gravar as configurações.
+
+> [!NOTE]
+> - Ao marcar a opção "Não mostrar veículos da lista" não será enviado ao discord, quando o servidor iniciar, a posição dos veículos listados. Isso é útil quando o servidor possui eventos de spaw de veículos e os mesmos não devem ser informado sua posição aos players.
+> - Para editar a lista, basta clicar no link "Lista" e alterar ou acrescentar os dados do arquivo.
+> - Ao adicionar novos veículos, informe o nome de classe do veículo desejado. Recomenda-se copiar e colar o nome de classe, pois se ficar errado o sistema irá enviar a posição do veículo normalmente.
 
 ## Sobre os botões
 
