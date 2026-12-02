@@ -30,8 +30,6 @@ Para configurar o nome do mapa a ser utilizado no discord para abrir o site [iZu
 > Esta configuração é útil para ao clicar no link disponibilizado no webhook (imagem abaixo), abrir o site na localização das coordenadas capturadas.<br>
 > Clique aqui para ver um exemplo: [Abrir no iZurvive](https://www.izurvive.com/chernarusplus/#location=5505;14531)
 
-<br><br>
-webhook:<br>
 <img width="463" height="343" alt="Untitled" src="https://github.com/user-attachments/assets/ffc89fea-556b-4aec-a6b9-9d3fa5636862" />
 
 
