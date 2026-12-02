@@ -11,7 +11,7 @@ Para configurar o nome do mapa a ser utilizado no discord para abrir o site izur
 5. Clique em **OK** para gravar as configurações.<br><br>
 
 > [!NOTE]
-> - Informe o nome do mapa exatamente como exibido no site [iZurvive](https://izurvive.com/?utm_source=chatgpt.com). Para isso, acesse o site, selecione o mapa utilizado pelo servidor e copie o nome exibido na barra de endereço do navegador.
+> - Informe o nome do mapa exatamente como exibido no site [iZurvive](https://izurvive.com). Para isso, acesse o site, selecione o mapa utilizado pelo servidor e copie o nome exibido na barra de endereço do navegador.
 > - Repita o processo para os outros servidores caso houver.
 
 ## Sobre os botões
