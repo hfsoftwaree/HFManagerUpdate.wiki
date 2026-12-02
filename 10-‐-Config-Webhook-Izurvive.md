@@ -1,6 +1,6 @@
 # Configurar Webhook Izurvive
 
-Para configurar o nome do mapa a ser utilizado no discord para abrir o site [iZurvive](https://izurvive.com) diretamente no mapa definido, siga as etapas abaixo:
+Para configurar o nome do mapa a ser utilizado no discord para abrir o site [iZurvive](https://izurvive.com) diretamente no mapa definido e na localização informada no webhook, siga as etapas abaixo:
 
 1. Clique em **Configuração**.
 2. Selecione **Webhook**.
