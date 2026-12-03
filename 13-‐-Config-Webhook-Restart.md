@@ -9,9 +9,9 @@ Para configurar o canal do Discord que receberá alertas de **Restart** e **Para
 
    | Nº |  Campo | O que informar |
    |----|--------|----------------|
-   | 1 | Webhook s1 | Informe o endereço do canal do Discord que receberá o alerta de **Restart** para o servidor 1. |
-   | 2 | Webhook s2 | Informe o endereço do canal do Discord que receberá o alerta de **Restart** para o servidor 2. |
-   | 3 | Webhook s3 | Informe o endereço do canal do Discord que receberá o alerta de **Restart** para o servidor 3. |
+   | 1 | Webhook s1 | Informe o endereço do canal do Discord que receberá o alerta de **Restart** e **Parada para Backup** para o servidor 1. |
+   | 2 | Webhook s2 | Informe o endereço do canal do Discord que receberá o alerta de **Restart** e **Parada para Backup** para o servidor 2. |
+   | 3 | Webhook s3 | Informe o endereço do canal do Discord que receberá o alerta de **Restart** e **Parada para Backup** para o servidor 3. |
    | 4 | Mensagem a ser enviada avisando sobre o restart | Informe o texto da mensagem, sem informar o tempo (Exemplo na imagem abaixo). |
    | 5 | Mensagem a ser enviada avisando sobre parada para backup | Informe o texto da mensagem, sem informar o tempo (Exemplo na imagem abaixo). |
    | 6 | O envio das mensagens comecará em | Selecione com quantos minutos antes da parada do servidor as mensagens serão enviadas. |
