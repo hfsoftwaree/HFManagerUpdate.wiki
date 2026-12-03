@@ -28,4 +28,4 @@ Para configurar o canal do Discord que receberá o conteudo do arquivo **Serverc
 
 > Esta configuração é útil para a Administração do servidor receber o arquivo **Serverconsole.log** em um canal reservado no discord para analise sem a necessidade de navegar até a pasta do servidor 
 
-<img width="1070" height="276" alt="Untitled" src="https://github.com/user-attachments/assets/a1013f97-f360-4368-8eb2-e0c3eb81e80d" />
+<img width="828" height="278" alt="Untitled" src="https://github.com/user-attachments/assets/82cfdaa3-24ed-4ec9-9bbf-b70d46384a38" />
