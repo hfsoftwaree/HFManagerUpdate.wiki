@@ -28,8 +28,8 @@ Para configurar o canal do Discord que receberá alertas de **Restart** e **Para
 <img width="889" height="487" alt="Capture" src="https://github.com/user-attachments/assets/76daf5e5-e3bf-466a-a3a8-b497205146f9" /><br><br>
 
 > [!NOTE]
-> Ao preencher o texto dos campos 4 e 5 não foi informado o tempo porque o sistema o informará automaticamente conforme selecionado no campo do item 6.<br>
-> Abaixo há um exemplo de como será exibido no discord
+> - Ao preencher o texto dos campos 4 e 5 não foi informado o tempo porque o sistema o informará automaticamente conforme selecionado no campo do item 6.<br>
+> - Abaixo há um exemplo de como será exibido no discord
 
 ## Finalidade desta configuração
 
