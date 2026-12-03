@@ -1,6 +1,6 @@
 # Configurar Webhook Restart
 
-Para configurar o canal do Discord que receberá alertas de **Restart**, siga as etapas abaixo:
+Para configurar o canal do Discord que receberá alertas de **Restart** e **Parada para Backup**, siga as etapas abaixo:
 
 1. Clique em **Configuração**.
 2. Selecione **Webhook**.
@@ -25,10 +25,14 @@ Para configurar o canal do Discord que receberá alertas de **Restart**, siga as
 | **SALVAR** | Salva os dados inseridos no formulário. |
 | **RETORNAR** | Fecha o formulário atual. |
 <br>
-<img width="889" height="487" alt="Capture" src="https://github.com/user-attachments/assets/76daf5e5-e3bf-466a-a3a8-b497205146f9" />
+<img width="889" height="487" alt="Capture" src="https://github.com/user-attachments/assets/76daf5e5-e3bf-466a-a3a8-b497205146f9" /><br><br>
+
+> [!NOTE]
+> Ao preencher o texto dos campos 4 e 5 não foi informado o tempo porque o sistema o informará automaticamente conforme selecionado no campo do item 6.<br>
+> Abaixo há um exemplo de como será exibido no discord
 
 ## Finalidade desta configuração
 
-> Esta configuração é útil para a Administração do servidor receber o arquivo **Serverconsole.log** em um canal reservado no discord para analise sem a necessidade de navegar até a pasta do servidor 
+> Esta configuração é útil para informar aos player, no discord, sobre **Restart** e também **Parada para Backup**. As mesmas mensagens também serão enviadas dentro do jogo via **RCON**.
 
-<img width="828" height="278" alt="Untitled" src="https://github.com/user-attachments/assets/82cfdaa3-24ed-4ec9-9bbf-b70d46384a38" />
+<img width="495" height="351" alt="Untitled" src="https://github.com/user-attachments/assets/794944ad-b94c-405d-ae9b-6b6c0e90df0e" />
