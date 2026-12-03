@@ -1,6 +1,6 @@
-# Configurar Webhook Crash [Log]
+# Configurar Webhook Serverconsole [Log]
 
-Para configurar o canal do Discord que receberá o conteudo do arquivo **Crash.log** da última sessão, siga as etapas abaixo:
+Para configurar o canal do Discord que receberá o conteudo do arquivo **serverconsole.log**, siga as etapas abaixo:
 
 1. Clique em **Configuração**.
 2. Selecione **Webhook**.
