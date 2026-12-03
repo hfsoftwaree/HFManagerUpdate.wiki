@@ -22,10 +22,10 @@ Para configurar o canal do Discord que receberá o conteudo do arquivo **Serverc
 | **SALVAR** | Salva os dados inseridos no formulário. |
 | **RETORNAR** | Fecha o formulário atual. |
 <br>
-<img width="882" height="350" alt="Capture" src="https://github.com/user-attachments/assets/557fa25e-15de-44a0-a01e-2dc6d1cc15d4" />
+<img width="892" height="360" alt="Capture" src="https://github.com/user-attachments/assets/7d949099-2b8c-4ab9-a146-a6f5a4ef0ad0" />
 
 ## Finalidade desta configuração
 
-> Esta configuração é útil para a Administração do servidor receber o arquivo **crash.log** em um canal reservado no discord para analise sem a necessidade de navegar até a pasta do servidor 
+> Esta configuração é útil para a Administração do servidor receber o arquivo **Serverconsole.log** em um canal reservado no discord para analise sem a necessidade de navegar até a pasta do servidor 
 
 <img width="1070" height="276" alt="Untitled" src="https://github.com/user-attachments/assets/a1013f97-f360-4368-8eb2-e0c3eb81e80d" />
