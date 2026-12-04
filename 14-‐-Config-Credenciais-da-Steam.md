@@ -9,7 +9,7 @@ Para configurar as credenciais da **Steam**, siga as etapas abaixo:
 
    | Nº |  Campo | O que informar |
    |----|--------|----------------|
-   | 1 | Caminho do Steamcmd.exe | Este campo, por padrão, já estará informado. |
+   | 1 | Caminho do Steamcmd.exe | Selecione o arquivo **steamcmd.exe**. Caminho padrão: C:\HF_Software\HFManager\Steamcmd\steamcmd.exe |
    | 2 | Login | Informe o login da Steam. |
    | 3 | Senha | Informe a senha da Steam. |
 
