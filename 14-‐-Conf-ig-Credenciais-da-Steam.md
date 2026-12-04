@@ -16,7 +16,7 @@ Para configurar as credenciais da **Steam**, siga as etapas abaixo:
 5. Clique em **Salvar** para gravar as configurações.<br>
 
 > [!NOTE]
-> Com o objetivo de proteger suas credenciais, os dados de login e senha são armazenados de forma criptografada e não são mais exibidos no formato original. Para modifica-los é necessário primeiro apagar os dados atuais internamente, através do botão **Limpar Credenciais**.
+> Com o objetivo de proteger suas credenciais, os dados de login e senha são armazenados de forma criptografada e não são mais exibidos em seu formato original. Para modificá-los, é necessário primeiro apagar os dados atuais internamente, por meio do botão **Limpar Credenciais**.
 <br>
 
 
