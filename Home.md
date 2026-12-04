@@ -8,9 +8,9 @@ Utilize os menus ao lado para configurar o sistema.
 > [!NOTE]
 > Wiki do menu:<br>
 > - **Configuração**: Concluído!<br>
-> - **Integração**: Em andamento...<br>
-> - **Parametros**: Em andamento...<br>
-> - **Sobre**: Em andamento...
+> - **Integração**: Em breve...<br>
+> - **Parametros**: Em breve...<br>
+> - **Sobre**: Em breve...
 <br>
 
 <img width="410" height="362" alt="Capture" src="https://github.com/user-attachments/assets/f2dc0b7a-ae25-4ae2-a572-72cf022fab20" />
