@@ -1,4 +1,4 @@
-# Bem-vindo à Wiki do HF Manager
+# Bem-vindo à documentação do HF Manager
 
 Utilize os menus ao lado para configurar o sistema.
 
