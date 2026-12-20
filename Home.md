@@ -8,7 +8,7 @@ Utilize os menus ao lado para configurar o sistema.
 > [!NOTE]
 > Wiki do menu:<br>
 > - **Configuração**: Concluído!<br>
-> - **Integração**: Em breve...<br>
+> - **Integração**: Concluído parcialmente!<br>
 > - **Parametros**: Em breve...<br>
 > - **Sobre**: Em breve...
 <br>
