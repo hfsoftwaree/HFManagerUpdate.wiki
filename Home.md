@@ -9,7 +9,7 @@ Utilize os menus ao lado para configurar o sistema.
 > Wiki do menu:<br>
 > - **Configuração**: Concluído!<br>
 > - **Integração**: Concluído parcialmente!<br>
-> - **Parametros**: Em breve...<br>
+> - **Parametros**: Em adamento...<br>
 > - **Sobre**: Em breve...
 <br>
 
