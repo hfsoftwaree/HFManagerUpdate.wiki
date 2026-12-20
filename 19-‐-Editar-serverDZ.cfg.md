@@ -3,9 +3,9 @@
 Para editar o arquivo **serverDZ.cfg**, siga as etapas abaixo:
 
 1. Clique em **Parametros**.
-2. Selecione **ServerDZ.cfg*.
+2. Selecione **ServerDZ.cfg**.
 3. Clique em **S1, S2 ou S3**.
-4. Na primeira execução, selecione o arquivo serverDZ.cfg correspondente ao servidor.
+4. Na primeira execução, selecione o arquivo **serverDZ.cfg** correspondente ao servidor.
 5. Com a tela Configuração aberta, edite as configurações desejadas.
 
 6. Clique em **Salvar** para gravar as alterações.<br>
