@@ -24,8 +24,11 @@ Para acessar o formulário **Painel de Controle**, siga as etapas abaixo:
 > - O monitoramento de atualizações da **steam** ocorre por outro processo<br>
 
 4. Clique em **Salvar** para gravar as alterações.<br>
-<br>
+<img width="643" height="373" alt="dayz" src="https://github.com/user-attachments/assets/07ba3bc8-6734-48e1-b34d-c205ecf5775a" /><br>
+> [!IMPORTANT]
+> - Após salvar as alterações, edite o campo **Mensagem sobre update do Dayz/MOD** e mantenha o mesmo tempo definido no campo [2] 
 
+<br>
 ## Sobre os botões
 
 | Botão | Função |
