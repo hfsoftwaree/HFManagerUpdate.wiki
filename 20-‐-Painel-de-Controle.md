@@ -10,7 +10,7 @@ Para acessar o formulário **Painel de Controle**, siga as etapas abaixo:
    | Nº |  Campo | O que informar |
    |----|--------|----------------|
    | 1 | Intervado de tempo para buscar atualização... | Informe o intervalo de tempo que o sistema buscará por atualização. |
-   | 2 | Quanto tempo ap´s  detectar atualização o servior será encerrado | Informe por quanto tempo o servidor irá aguardar antes de encerrar após detectar atualização.
+   | 2 | Quanto tempo após detectar atualização o servior será encerrado | Informe por quanto tempo o servidor irá aguardar antes de encerrar após detectar atualização.
    | 3 | Aguardar quanto tempo após o servidor ser encerrado para atualizar os arquivos | Informe quanto tempo o servidor irá aguardar para atualizar os arquivos após ser encerrado.
 
    ### Aba Backup
