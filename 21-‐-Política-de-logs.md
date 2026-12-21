@@ -2,7 +2,7 @@
 
 Para acessar o formulário **Política de logs**, siga as etapas abaixo:
 
-1. Clique em **Parametros**.
+1. Clique em **Parâmetros**.
 2. Clique em **Política de logs**.
 3. Com a tela Configuração aberta, preencha os campos:
 
