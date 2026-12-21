@@ -2,7 +2,7 @@
 
 Para acessar o formulário **Painel de Controle**, siga as etapas abaixo:
 
-1. Clique em **Parametros**.
+1. Clique em **Parâmetros**.
 2. Clique em **Painel de Controle**.
 3. Com a tela Configuração aberta, edite as configurações desejadas.
 
