@@ -23,7 +23,8 @@ Abaixo, confira o andamento da documentação de cada menu:
 
 <br>
 
-<img width="410" height="362" alt="Capture" src="https://github.com/user-attachments/assets/f2dc0b7a-ae25-4ae2-a572-72cf022fab20" />
+# Tela Principal
+<img width="410" height="362" alt="Capture" src="https://github.com/user-attachments/assets/f2dc0b7a-ae25-4ae2-a572-72cf022fab20" /><br>
 
 | Botão/Componente | Função |
 |------------------|--------|
