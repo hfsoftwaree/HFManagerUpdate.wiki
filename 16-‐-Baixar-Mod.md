@@ -7,7 +7,7 @@ Para baixar **MODs**, siga as etapas abaixo:
 3. Clique em **Baixar MOD**.
 4. Com a tela aberta, siga as orientações descritas na própria página.
 
-<img width="1355" height="771" alt="baixarmod" src="https://github.com/user-attachments/assets/328a2230-f826-4589-b85e-4dffdc4d2973" />
+<img width="1355" height="671" alt="baixarmod" src="https://github.com/user-attachments/assets/328a2230-f826-4589-b85e-4dffdc4d2973" />
 
 > [!NOTE]
 > A página da Steam exibida serve apenas para navegação. Utilize os botões do próprio formulário (à direita) para realizar as ações desejadas.
